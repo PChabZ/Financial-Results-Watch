@@ -1,5 +1,18 @@
 [
  {
+  "body": "<p>Le relevé a échoué (HTTPError: 403 Client Error: Forbidden for url: https://www.legrand.com/fr/investisseurs-et-actionnaires/chiffres-cles-etats-financiers). L'historique est conservé ; le suivi reprendra automatiquement.</p>",
+  "date": "2027-01-01T14:52:13.006599+00:00",
+  "guid": "81857be0ea3f86fd597bfbd39e844fc3a2b651b9",
+  "kind": "alert",
+  "link": "https://www.legrand.com/fr/investisseurs-et-actionnaires/chiffres-cles-etats-financiers",
+  "links": [],
+  "page": "https://www.legrand.com/fr/investisseurs-et-actionnaires/chiffres-cles-etats-financiers",
+  "see_also": null,
+  "site": "Legrand",
+  "slug": "legrand",
+  "title": "⚠️ Legrand : page à vérifier"
+ },
+ {
   "body": "<ul><li><a href=\"https://www.bilfinger.com/fileadmin/One_Global_Website/Investors/IRgemListe/Publikationen/Quartalsberichtserstattung/2026/Q3/Segment_International_Technical_Correction_to_Q3_Reporting.pdf\">Segment International: Technical Correction to Q3 Reporting [pdf, 120.6 KB]</a></li></ul><p>Page : <a href=\"https://www.bilfinger.com/en/investors/publications/quarterly-reporting/\">https://www.bilfinger.com/en/investors/publications/quarterly-reporting/</a></p>",
   "date": "2026-12-18T20:46:05.377476+00:00",
   "guid": "bd78e4fd8ebea0471cb9dcd34683b33c08007466",
